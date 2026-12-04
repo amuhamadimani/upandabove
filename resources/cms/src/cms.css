@@ -1,0 +1,151 @@
+@import "tailwindcss" source(none);
+@source "../ui";
+@source "../../views/admin";
+/* Names the old build also picked up from its other files: kept so the stylesheet stays the same. */
+@source inline("inline static");
+
+/* CMS design system: the Stockly v3 tokens (docs/design/DESIGN.md + BRAND.md in warehouse-app), reused as-is.
+   Neutral ink scale, one purple accent, red for warnings only, green/yellow for status pills only. */
+@theme {
+  --font-sans: 'Satoshi', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+
+  --color-ink-950: #0a0a0a;
+  --color-ink-900: #171717;
+  --color-ink-800: #262626;
+  --color-ink-700: #404040;
+  --color-ink-600: #525252;
+  --color-ink-500: #737373;
+  --color-ink-400: #a3a3a3;
+  --color-ink-300: #d4d4d4;
+  --color-ink-200: #e5e5e5;
+  --color-ink-150: #ededed;
+  --color-ink-100: #f5f5f5;
+  --color-ink-50: #fafafa;
+
+  --color-accent: #5e42de;
+  --color-accent-hover: #4b32c3;
+  --color-accent-soft: #f3f0fd;
+
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-danger-soft: #fef2f2;
+  --color-danger-bright: #ff383c;
+
+  --color-success: #166534;
+  --color-success-soft: #f0fdf4;
+  --color-warning: #854d0e;
+  --color-warning-soft: #fefce8;
+
+  --radius-control: 6px;
+  --radius-card: 8px;
+  --radius-panel: 12px;
+
+  --shadow-btn: 0 1px 2px rgb(10 10 10 / 0.06), 0 1px 1px rgb(10 10 10 / 0.03);
+  --shadow-btn-strong: 0 1px 3px rgb(10 10 10 / 0.12), 0 1px 2px rgb(10 10 10 / 0.06);
+  --shadow-pop: 0 12px 24px -6px rgb(10 10 10 / 0.12), 0 2px 6px rgb(10 10 10 / 0.06);
+
+  --ease-out-quart: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html { font-family: var(--font-sans); background: #fff; color: var(--color-ink-900); -webkit-font-smoothing: antialiased; }
+  body { font-size: 14px; line-height: 20px; }
+  button { cursor: pointer; }
+  [hidden] { display: none !important; }
+  :focus-visible { outline: 2px solid var(--color-ink-900); outline-offset: 2px; }
+  select:not([multiple]) {
+    appearance: none;
+    padding-right: 2.25rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23737373' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6l6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 16px 16px;
+  }
+}
+
+@layer components {
+  /* Buttons: heights 30 / 36 / 48, radius 6, one primary per view. */
+  .btn { @apply inline-flex h-9 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-control px-3.5 text-sm font-medium transition-colors duration-150 ease-out-quart; }
+  .btn:disabled, .btn[aria-disabled='true'] { @apply cursor-not-allowed opacity-45 shadow-none; }
+  .btn-sm { @apply h-[30px] gap-1.5 px-2.5 text-[13px]; }
+  .btn-lg { @apply h-12 px-5; }
+  .btn-primary { @apply bg-accent text-white shadow-btn-strong hover:bg-accent-hover; }
+  .btn-secondary { @apply border border-ink-300 bg-white text-ink-900 shadow-btn hover:border-ink-500 hover:bg-ink-50; }
+  .btn-ghost { @apply text-ink-600 hover:bg-ink-100 hover:text-ink-900; }
+  .btn-danger { @apply bg-danger text-white shadow-btn-strong hover:bg-danger-hover; }
+  .btn-danger-soft { @apply text-danger hover:bg-danger-soft hover:text-danger-hover; }
+  .btn-icon { @apply grid size-8 place-items-center rounded-control text-ink-500 transition-colors duration-150 hover:bg-ink-100 hover:text-ink-900; }
+
+  /* Fields */
+  .label { @apply mb-1.5 block text-sm font-medium text-ink-900; }
+  .hint { @apply mt-1.5 text-[13px] leading-5 text-ink-500; }
+  .req { @apply text-danger; }
+  .input { @apply h-9 w-full rounded-control border border-ink-300 bg-white px-3 text-sm text-ink-900 placeholder:text-ink-400 focus:border-ink-900 focus:outline-none focus:ring-[3px] focus:ring-ink-900/10; }
+  textarea.input { @apply h-auto min-h-24 py-2 leading-5; }
+  .input[aria-invalid='true'] { @apply border-danger focus:ring-danger/15; }
+  .check { @apply size-4 shrink-0 rounded-[4px] border-ink-300 accent-accent; }
+
+  /* Cards and panels */
+  .card { @apply rounded-card border border-ink-200 bg-white; }
+  .card-head { @apply flex items-center gap-2 border-b border-ink-150 px-5 py-3.5; }
+  .card-title { @apply text-sm font-bold text-ink-900; }
+  .card-body { @apply p-5; }
+
+  /* Status pills: 24 px, tinted. Green and yellow only here. */
+  .badge { @apply inline-flex h-6 items-center gap-1 whitespace-nowrap rounded-full px-2.5 text-xs font-medium; }
+  .badge svg { @apply size-3.5; }
+  .badge-done { @apply bg-success-soft text-success; }
+  .badge-wait { @apply bg-warning-soft text-warning; }
+  .badge-plain { @apply bg-ink-100 text-ink-700; }
+  .badge-draft { @apply border border-ink-200 bg-ink-50 text-ink-600; }
+  .badge-alert { @apply bg-danger-soft text-danger; }
+  .badge-accent { @apply bg-accent-soft text-accent; }
+  .count { @apply grid size-[18px] place-items-center rounded-full bg-danger text-[11px] font-semibold leading-none text-white; }
+
+  /* Tables: wrapper radius 8, header ink-50, rows 52 px. */
+  .tablewrap { @apply overflow-x-auto rounded-card border border-ink-200; }
+  .t { @apply w-full min-w-[720px] border-collapse text-left text-sm; }
+  .t th { @apply h-10 bg-ink-50 px-4 text-xs font-medium text-ink-500; }
+  .t td { @apply h-[52px] border-t border-ink-150 px-4 align-middle text-ink-700; }
+  .t tbody tr { @apply transition-colors duration-150 hover:bg-ink-50; }
+  .t .num { @apply text-right tabular-nums; }
+  .t .nowrap { @apply whitespace-nowrap; }
+  .t .rowact { @apply flex justify-end gap-1 opacity-0 transition-opacity duration-150; }
+  .t tr:hover .rowact, .t tr:focus-within .rowact { @apply opacity-100; }
+  .t a.cell-title { @apply font-medium text-ink-900 hover:underline; }
+
+  /* Thumbnails: flat placeholders until real images exist. */
+  .thumb { @apply grid h-9 w-14 shrink-0 place-items-center overflow-hidden rounded-[6px] border border-ink-150 bg-ink-100 text-ink-400; }
+
+  /* Rail (72 px, black) and module menu (224 px). */
+  .rail-link { @apply relative flex w-16 flex-col items-center gap-1 rounded-card pb-1.5 pt-2 text-[11px] font-medium leading-[14px] text-ink-400 transition-colors duration-150 hover:text-white; }
+  .rail-link[aria-current='page'] { @apply text-white; }
+  .rail-link[aria-current='page']::before {
+    content: '';
+    position: absolute;
+    top: 4px;
+    left: 50%;
+    width: 26px;
+    height: 26px;
+    margin-left: -13px;
+    border-radius: 999px;
+    background: var(--color-accent);
+    filter: blur(5px);
+  }
+  .rail-link svg { @apply relative; }
+  .menu-link { @apply mt-0.5 flex h-[34px] items-center gap-2.5 rounded-control px-2.5 text-sm font-medium text-ink-700 transition-colors duration-150 hover:bg-ink-100 hover:text-ink-900; }
+  .menu-link svg { @apply text-ink-500; }
+  .menu-link[aria-current='page'] { @apply bg-ink-150 text-ink-900; }
+  .menu-link[aria-current='page'] svg { @apply text-ink-900; }
+
+  /* Segmented control and dropzone */
+  .seg { @apply inline-flex rounded-control bg-ink-100 p-0.5; }
+  .seg button { @apply h-8 rounded-[5px] px-3 text-sm font-medium text-ink-600 transition-colors duration-150; }
+  .seg button[aria-pressed='true'] { @apply bg-white text-ink-900 shadow-btn-strong; }
+  .drop { @apply grid place-items-center gap-1 rounded-card border border-dashed border-ink-300 bg-ink-50 px-4 py-8 text-center text-[13px] text-ink-500 transition-colors duration-150 hover:border-ink-500; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+

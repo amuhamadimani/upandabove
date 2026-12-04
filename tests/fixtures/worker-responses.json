@@ -1,0 +1,331 @@
+{
+  "getData": {
+    "me": "dev@example.com",
+    "works": [
+      {
+        "id": "W001",
+        "title": "*IFFINA+* 2025",
+        "slug": "iffina-plus-2025",
+        "client": "Mahala",
+        "year": 2025,
+        "info": "Strengthened the IFFINA+ brand narrative with “Story of Origin”, unlocking untapped potential and expanding audience scope.",
+        "scope": "SC01,SC02,SC03,SC04",
+        "result": "15,000+ visitors",
+        "cover": "assets/figma/work-mind.webp",
+        "status": "Visible",
+        "featured": true,
+        "order": 1,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "W002",
+        "title": "Butter *Baby*",
+        "slug": "butter-baby",
+        "client": "Butter Baby Indonesia",
+        "year": "",
+        "info": "",
+        "scope": "SC05,SC06,SC07",
+        "result": "",
+        "cover": "assets/figma/work-kimball.webp",
+        "status": "Visible",
+        "featured": true,
+        "order": 2,
+        "updated_at": "2026-11-28T08:43:54.604Z",
+        "updated_by": "dev@example.com"
+      },
+      {
+        "id": "W003",
+        "title": "Labinak",
+        "slug": "labinak",
+        "client": "Anami Films",
+        "year": "",
+        "info": "",
+        "scope": "SC05,SC08,SC09",
+        "result": "",
+        "cover": "assets/figma/banner.webp",
+        "status": "Visible",
+        "featured": true,
+        "order": 3,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "W004",
+        "title": "Project 4",
+        "slug": "project-4",
+        "client": "",
+        "year": "",
+        "info": "",
+        "scope": "",
+        "result": "",
+        "cover": "assets/figma/work-henri.webp",
+        "status": "Visible",
+        "featured": true,
+        "order": 4,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      }
+    ],
+    "gallery": [
+      {
+        "id": "G001",
+        "work_id": "W001",
+        "image": "assets/figma/work-henri.webp",
+        "width": "Wide",
+        "order": 1
+      },
+      {
+        "id": "G002",
+        "work_id": "W001",
+        "image": "assets/images/sofa.webp",
+        "width": "Narrow",
+        "order": 2
+      },
+      {
+        "id": "G003",
+        "work_id": "W001",
+        "image": "assets/images/portrait.webp",
+        "width": "Narrow",
+        "order": 3
+      },
+      {
+        "id": "G004",
+        "work_id": "W001",
+        "image": "assets/images/stairs.webp",
+        "width": "Wide",
+        "order": 4
+      },
+      {
+        "id": "G005",
+        "work_id": "W001",
+        "image": "assets/figma/thumb-work-henri.webp",
+        "width": "Narrow",
+        "order": 5
+      },
+      {
+        "id": "G006",
+        "work_id": "W001",
+        "image": "assets/images/window.webp",
+        "width": "Narrow",
+        "order": 6
+      },
+      {
+        "id": "G007",
+        "work_id": "W001",
+        "image": "assets/figma/work-kimball.webp",
+        "width": "Wide",
+        "order": 7
+      },
+      {
+        "id": "G008",
+        "work_id": "W001",
+        "image": "assets/images/liquid.webp",
+        "width": "Narrow",
+        "order": 8
+      },
+      {
+        "id": "G009",
+        "work_id": "W001",
+        "image": "assets/figma/thumb-work-mind.webp",
+        "width": "Narrow",
+        "order": 9
+      },
+      {
+        "id": "G010",
+        "work_id": "W001",
+        "image": "assets/figma/banner.webp",
+        "width": "Wide",
+        "order": 10
+      }
+    ],
+    "scope": [
+      {
+        "id": "SC01",
+        "name": "Brand Strategy & Positioning",
+        "order": 1,
+        "status": "Active"
+      },
+      {
+        "id": "SC02",
+        "name": "Brand Identity",
+        "order": 2,
+        "status": "Active"
+      },
+      {
+        "id": "SC03",
+        "name": "Event Concept",
+        "order": 3,
+        "status": "Active"
+      },
+      {
+        "id": "SC04",
+        "name": "Marketing Comms Strategy & Planning",
+        "order": 4,
+        "status": "Active"
+      },
+      {
+        "id": "SC05",
+        "name": "Brand Experience",
+        "order": 5,
+        "status": "Active"
+      },
+      {
+        "id": "SC06",
+        "name": "Event Production",
+        "order": 6,
+        "status": "Active"
+      },
+      {
+        "id": "SC07",
+        "name": "Event Operations",
+        "order": 7,
+        "status": "Active"
+      },
+      {
+        "id": "SC08",
+        "name": "Creative Design Solution",
+        "order": 8,
+        "status": "Active"
+      },
+      {
+        "id": "SC09",
+        "name": "Out-of-Home",
+        "order": 9,
+        "status": "Active"
+      }
+    ],
+    "clients": [
+      {
+        "id": "C001",
+        "name": "Northwind",
+        "logo": "assets/clients/northwind.svg",
+        "order": 1,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "C002",
+        "name": "Lumen",
+        "logo": "assets/clients/lumen.svg",
+        "order": 2,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "C003",
+        "name": "Orbit",
+        "logo": "assets/clients/orbit.svg",
+        "order": 3,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "C004",
+        "name": "Kora",
+        "logo": "assets/clients/kora.svg",
+        "order": 4,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "C005",
+        "name": "Fable",
+        "logo": "assets/clients/fable.svg",
+        "order": 5,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "C006",
+        "name": "Atlas",
+        "logo": "assets/clients/atlas.svg",
+        "order": 6,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "C007",
+        "name": "Verdant",
+        "logo": "assets/clients/verdant.svg",
+        "order": 7,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "C008",
+        "name": "Pulse",
+        "logo": "assets/clients/pulse.svg",
+        "order": 8,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "C009",
+        "name": "Halo",
+        "logo": "assets/clients/halo.svg",
+        "order": 9,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      },
+      {
+        "id": "C010",
+        "name": "Mono",
+        "logo": "assets/clients/mono.svg",
+        "order": 10,
+        "updated_at": "2026-11-28T08:43:54.587Z",
+        "updated_by": "admin@example.com"
+      }
+    ],
+    "changes": [
+      {
+        "time": "2026-11-28T08:43:54.604Z",
+        "by": "dev@example.com",
+        "area": "Works",
+        "item": "Butter Baby",
+        "action": "Edited",
+        "detail": "Title changed",
+        "item_id": "W002"
+      }
+    ],
+    "publishes": [
+      {
+        "id": "P001",
+        "time": "2026-11-28T08:43:54.587Z",
+        "by": "admin@example.com",
+        "summary": "Starting point: the website as it was when the CMS was set up",
+        "result": "Live",
+        "commit": ""
+      }
+    ],
+    "lastPublish": {
+      "id": "P001",
+      "time": "2026-11-28T08:43:54.587Z",
+      "by": "admin@example.com",
+      "summary": "Starting point: the website as it was when the CMS was set up",
+      "result": "Live",
+      "commit": ""
+    },
+    "pending": [
+      {
+        "area": "Works",
+        "item_id": "W002",
+        "item": "Butter Baby",
+        "action": "Edited",
+        "detail": "Title changed",
+        "by": "dev@example.com",
+        "time": "2026-11-28T08:43:54.604Z"
+      }
+    ],
+    "siteBase": "https://cdn.jsdelivr.net/gh/amuhamadimani/upandabove@main/",
+    "publishConnected": false,
+    "canSignOut": false
+  },
+  "saveWork": {
+    "id": "W002"
+  },
+  "uploadImage": {
+    "id": "cf8c749f2e614ba9",
+    "name": "a.png"
+  }
+}

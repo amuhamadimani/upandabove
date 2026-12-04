@@ -1,0 +1,4 @@
+# deploy/push.sh sends only what the app needs; these are never to go into the image.
+.env
+bootstrap/cache/*.php
+public/media

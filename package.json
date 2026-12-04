@@ -1,0 +1,23 @@
+{
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/main.css -o ./public/dist/tailwind.css --minify",
+    "build:js": "esbuild src/js/home.js src/js/work.js --bundle --format=iife --outdir=public/dist --minify",
+    "build:cms": "node scripts/build-cms.mjs",
+    "build": "npm run build:css && npm run build:js && npm run build:cms",
+    "visual:baseline": "VISUAL_TARGET=baseline playwright test --update-snapshots",
+    "test:visual": "playwright test",
+    "test:ui": "npm run build && playwright test -c playwright.ui.config.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@tailwindcss/cli": "4.3.3",
+    "esbuild": "0.28.1",
+    "tailwindcss": "4.3.3"
+  },
+  "dependencies": {
+    "gsap": "3.15.0",
+    "lenis": "1.3.25"
+  }
+}

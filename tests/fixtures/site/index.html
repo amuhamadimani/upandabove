@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>document.documentElement.classList.add('js');</script>
+  <script>try{var d=document.documentElement;if(sessionStorage.getItem('page-transition')){sessionStorage.removeItem('page-transition');d.classList.add('is-entering');setTimeout(function(){d.classList.remove('is-entering')},4000)}}catch(e){}</script>
+  <title>Up+Above — A strategic creative company</title>
+  <meta name="description" content="We are your uprising brain+butter partner that helps you and your brand upscale by connecting strategy with purpose. Upward thinking. Above creating.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:title" content="Up+Above — A strategic creative company">
+  <meta property="og:description" content="Upward thinking. Above creating.">
+  <meta property="og:image" content="assets/figma/banner.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Inter+Tight:wght@400;500;600&family=Instrument+Sans:wght@500..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dist/tailwind.css">
+</head>
+<body class="home bg-black font-body text-ink">
+  <div class="page-curtain" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.9727 0H14.7471C14.7505 2.63025 14.8307 5.14353 14.388 7.74646C14.241 8.61351 14.2026 9.52316 14.0437 10.3993C14.6092 10.2476 15.3362 10.2111 15.922 10.1043C18.6297 9.61049 21.259 9.68915 24 9.69265V14.4811H14.1596C14.3536 15.9983 14.6397 17.7462 14.716 19.2522C14.7827 20.5661 14.7493 22.1352 14.7471 23.4683C14.755 23.6825 14.7545 23.7383 14.716 23.9482C14.6075 24.0293 10.4732 23.9912 9.9727 23.9902V14.4811H0V9.69265C1.64926 9.69028 3.4881 9.62003 5.11587 9.75323C6.57807 9.87272 8.54392 10.0905 9.9727 10.4045V0Z"/></svg></div>
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:bg-ink focus:px-4 focus:py-3 focus:text-black">Skip to content</a>
+
+  <header class="home-header fixed inset-x-0 top-0 z-50 flex h-10 items-center bg-black md:h-12 px-6" data-header>
+    <a href="#top" class="home-brand is-hidden md:hidden" aria-label="Up+Above, home"><img src="assets/figma/logo-hero.svg" width="1392" height="246" alt="" class="block h-4 w-auto"></a>
+    <nav class="flex flex-1 items-center gap-6 t-nav font-medium text-white max-md:hidden" aria-label="Main">
+      <a href="#about" class="link-draw hit">About <span class="text-lime">+</span> us</a>
+      <a href="#services" class="link-draw hit">Services</a>
+      <a href="work.html" class="link-draw hit">Works<span class="text-lime">+</span></a>
+      <a href="#clients" class="link-draw hit">Seen &amp; Trusted</a>
+    </nav>
+    <a href="#contact" class="home-talk link-draw hit flex items-center gap-1.5 t-nav font-medium text-lime max-md:hidden">
+      Let’s talk <img src="assets/figma/arrow.svg" width="20" height="14" alt="">
+    </a>
+    <button type="button" class="home-burger md:hidden" aria-label="Menu" aria-expanded="false" aria-controls="home-menu" data-menu-toggle><span></span><span></span></button>
+  </header>
+
+  <div id="home-menu" class="home-menu md:hidden" data-menu aria-hidden="true">
+    <nav class="home-menu-panel" aria-label="Menu">
+      <a href="#about" class="home-menu-link" data-menu-link>About + us</a>
+      <a href="#services" class="home-menu-link" data-menu-link>Services</a>
+      <a href="work.html" class="home-menu-link" data-menu-link>Works+</a>
+      <a href="#clients" class="home-menu-link" data-menu-link>Seen &amp; Trusted</a>
+      <div class="home-menu-foot" data-menu-link>
+        <a href="#contact" class="home-menu-cta">Let’s talk <svg class="home-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M5 19L18.5 5.5M7.5 5H19v11.5"/></svg></a>
+        <p class="home-menu-label">Social</p>
+        <a href="https://www.instagram.com/upandabove_id/" target="_blank" rel="noopener" class="home-menu-social">Instagram <svg class="home-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M5 19L18.5 5.5M7.5 5H19v11.5"/></svg></a>
+        <a href="https://www.linkedin.com/company/upandabove-agency/" target="_blank" rel="noopener" class="home-menu-social">LinkedIn <svg class="home-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M5 19L18.5 5.5M7.5 5H19v11.5"/></svg></a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main" class="flex flex-col gap-6 pt-16 md:pt-[72px]">
+
+    <section id="top" class="px-6" aria-label="Up+Above">
+      <h1 class="home-mask overflow-hidden">
+        <img src="assets/figma/logo-hero.svg" width="1392" height="246" alt="Up+Above" class="block h-auto w-full" data-hero-mark>
+      </h1>
+    </section>
+
+    <div class="home-banner relative aspect-[4/5] overflow-hidden md:aspect-video" data-reveal-img>
+      <video class="absolute inset-0 size-full object-cover" autoplay muted loop playsinline preload="auto" poster="assets/video/hero-poster.webp" aria-label="Montage of Up+Above brand and campaign work" data-parallax-img data-hero-video>
+        <source src="assets/video/hero.mp4" type="video/mp4">
+        <source src="assets/video/hero.webm" type="video/webm">
+      </video>
+    </div>
+
+    <section id="about" aria-label="Who we are" class="bg-black px-6 pb-[var(--space-section)] pt-[clamp(48px,round(down,4.4vw,4px),64px)]">
+      <div class="flex flex-col items-start gap-8 md:flex-row md:justify-between">
+        <p class="t-micro text-lime">(Who we are)</p>
+        <div class="w-full md:w-[82.83%]">
+          <h2 class="home-about-title" data-words>A strategic creative company</h2>
+          <p class="home-statement text-[#f2f2ec] md:pr-16" data-words>
+            We are your <span class="whitespace-nowrap"><span class="hl">uprising</span>
+            <img src="assets/about/brain.webp" width="114" height="53" alt="" class="home-pill"></span>
+            <span class="hl">brain<span class="text-lime">+</span>butter</span> partner
+            that helps you and your brand <span class="whitespace-nowrap"><span class="hl">upscale</span>
+            <img src="assets/about/upscale.webp" width="114" height="53" alt="" class="home-pill"></span>
+            by <span class="whitespace-nowrap">connecting <span class="text-lime">+</span></span> strategy <span class="whitespace-nowrap">with <span class="hl">purpose</span>.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="framework" class="bg-black px-6 pb-[var(--space-section)]" aria-label="Framework">
+      <div class="flex flex-col items-start gap-8 md:flex-row md:justify-between">
+        <p class="t-micro text-lime">(The U+A way)</p>
+        <div class="w-full md:w-[82.83%] md:pr-16">
+        <div class="fw-flow" data-framework>
+          <div class="fw-stage">
+            <p class="fw-cap">We drive business <span class="hl">top funnel</span></p>
+            <div class="fw-body"><div class="fw-steps"><p>Brand strategy</p><span class="fw-go" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16"/><path d="M13 9l7 7-7 7" fill="none" stroke="#0B0B0A" stroke-width="2.4" stroke-linecap="square"/></svg></span><p>Brand experience</p></div></div>
+            <div class="fw-node"><span class="fw-dot"></span><span class="fw-name">Dissect</span></div>
+          </div>
+          <div class="fw-stage">
+            <p class="fw-cap">Connecting strategy <span class="text-lime">+</span> strength <span class="text-lime">+</span> <span class="hl">purpose</span></p>
+            <div class="fw-body"><div class="fw-plus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.9727 0H14.7471C14.7505 2.63025 14.8307 5.14353 14.388 7.74646C14.241 8.61351 14.2026 9.52316 14.0437 10.3993C14.6092 10.2476 15.3362 10.2111 15.922 10.1043C18.6297 9.61049 21.259 9.68915 24 9.69265V14.4811H14.1596C14.3536 15.9983 14.6397 17.7462 14.716 19.2522C14.7827 20.5661 14.7493 22.1352 14.7471 23.4683C14.755 23.6825 14.7545 23.7383 14.716 23.9482C14.6075 24.0293 10.4732 23.9912 9.9727 23.9902V14.4811H0V9.69265C1.64926 9.69028 3.4881 9.62003 5.11587 9.75323C6.57807 9.87272 8.54392 10.0905 9.9727 10.4045V0Z"/></svg></div></div>
+            <div class="fw-node"><span class="fw-dot"></span><span class="fw-name">Orchestrate</span></div>
+          </div>
+          <div class="fw-stage">
+            <p class="fw-cap">With impactful <span class="hl">bottom funnel</span></p>
+            <div class="fw-body"><div class="fw-steps"><p>Integrated marketing</p><span class="fw-go" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="16"/><path d="M13 9l7 7-7 7" fill="none" stroke="#0B0B0A" stroke-width="2.4" stroke-linecap="square"/></svg></span><p>Creative solutions</p></div></div>
+            <div class="fw-node"><span class="fw-dot"></span><span class="fw-name">Craft</span></div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="compound" class="bg-black px-6 pb-[calc(var(--space-section)/2)]" aria-label="Our compound">
+      <div class="flex flex-col items-start gap-8 md:flex-row md:justify-between">
+        <p class="t-micro text-lime">(Our compound)</p>
+        <div class="cmp-grid w-full md:w-[82.83%] md:pr-16">
+          <article class="cmp" data-reveal>
+            <div class="cmp-in">
+              <h3 class="cmp-name"><span class="cmp-no" aria-hidden="true">1</span>U<span class="text-lime">+</span>A <span class="hl">Roster</span></h3>
+              <p class="cmp-desc">Personal brand representation for creative industry leaders.</p>
+              <p class="cmp-tag">For the figures who are the brand.</p>
+            </div>
+            <span class="cmp-img" aria-hidden="true"><img src="assets/compound/roster.webp" width="270" height="320" alt="" loading="lazy"></span>
+          </article>
+          <article class="cmp" data-reveal>
+            <div class="cmp-in">
+              <h3 class="cmp-name"><span class="cmp-no" aria-hidden="true">2</span>Up <span class="hl">Market</span><span class="cmp-plus">+</span></h3>
+              <p class="cmp-desc">Market provider partner.</p>
+              <p class="cmp-tag">We curate market based on your crowd and momentum.</p>
+              <a href="https://www.instagram.com/upmarket_id/" target="_blank" rel="noopener" class="cmp-cta link-draw hit" aria-label="Find out more about Up Market on Instagram">Find out more <svg class="home-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
+            </div>
+            <span class="cmp-img" aria-hidden="true"><img src="assets/compound/up-market.webp" width="270" height="320" alt="" loading="lazy"></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-lime px-6 py-[var(--space-section)] text-black" data-nav-light>
+      <div class="flex flex-col gap-12 md:flex-row md:justify-between">
+        <p class="t-micro text-[#0B0B0A] md:shrink-0">(What we do)</p>
+
+        <div class="relative flex flex-col gap-[clamp(40px,6.111vw,88px)] md:w-[82.83%]">
+          <div class="flex flex-col gap-6 md:pr-[calc(270*var(--px)+24px)]" data-services>
+            <div class="home-svc is-open" data-reveal data-svc data-img="assets/services/brand-consultancy.webp">
+              <p class="svc-phase">Dissect <svg class="svc-arrow" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="square" aria-hidden="true"><path d="M14 6.5H3.3A1.33 1.33 0 0 1 2 5.17V1M10.67 3.17 14 6.5l-3.33 3.33"/></svg></p>
+              <h3><button type="button" class="home-svc-title" aria-expanded="true" aria-controls="svc-1" data-svc-trigger>Brand &amp; <span class="hl">marketing</span> consultancy</button></h3>
+              <div id="svc-1" class="home-svc-panel" data-svc-panel>
+                <p class="svc-note">Find the real challenge, and build a strategy around value, purpose and positioning that lasts.</p>
+                <ul>
+                <li data-img="assets/services/brand-audit.webp">Brand audit</li>
+                <li data-img="assets/services/brand-strategy.webp">Brand strategy &amp; positioning</li>
+                <li data-img="assets/services/brand-communication.webp">Brand communications strategy</li>
+                <li data-img="assets/services/corporate-branding.webp">Corporate branding</li>
+                <li data-img="assets/services/personal-branding.webp">Personal branding</li>
+              </ul>
+              </div>
+            </div>
+            <div class="home-svc" data-reveal data-reveal-delay="0.12" data-svc data-img="assets/services/campaign-experience.webp">
+              <p class="svc-phase">Orchestrate <svg class="svc-arrow" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="square" aria-hidden="true"><path d="M14 6.5H3.3A1.33 1.33 0 0 1 2 5.17V1M10.67 3.17 14 6.5l-3.33 3.33"/></svg></p>
+              <h3><button type="button" class="home-svc-title" aria-expanded="false" aria-controls="svc-2" data-svc-trigger>Campaign &amp; <span class="hl">brand</span> experience</button></h3>
+              <div id="svc-2" class="home-svc-panel" data-svc-panel>
+                <p class="svc-note">Bring the strategy to life where people can see and feel it, across every touchpoint.</p>
+                <ul>
+                <li data-img="assets/services/integrated-marketing.webp">Integrated marketing plan</li>
+                <li data-img="assets/services/campaign-strategy.webp">Campaign strategy &amp; activation</li>
+                <li data-img="assets/services/brand-experience.webp">Brand experience &amp; events</li>
+                <li data-img="assets/services/social-media.webp">Social media management</li>
+              </ul>
+              </div>
+            </div>
+            <div class="home-svc" data-reveal data-reveal-delay="0.24" data-svc data-img="assets/services/creative-design.webp">
+              <p class="svc-phase">Craft <svg class="svc-arrow" viewBox="0 0 16 11" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="square" aria-hidden="true"><path d="M14 6.5H3.3A1.33 1.33 0 0 1 2 5.17V1M10.67 3.17 14 6.5l-3.33 3.33"/></svg></p>
+              <h3><button type="button" class="home-svc-title" aria-expanded="false" aria-controls="svc-3" data-svc-trigger>Creative &amp; <span class="hl">design</span></button></h3>
+              <div id="svc-3" class="home-svc-panel" data-svc-panel>
+                <p class="svc-note">Make the brand visible, heard and remembered, everywhere it shows up.</p>
+                <ul>
+                <li data-img="assets/services/visual-identity.webp">Visual identity &amp; design</li>
+                <li data-img="assets/services/content-development.webp">Content development</li>
+                <li data-img="assets/services/digital-paid-media.webp">Digital + paid media</li>
+                <li data-img="assets/services/photo-videography.webp">Photo &amp; videography</li>
+              </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="home-svc-img relative overflow-hidden max-md:aspect-[270/320] max-md:w-2/3 md:absolute md:right-0 md:top-0 md:h-[320px] md:w-[270px]">
+            <img src="assets/services/brand-consultancy.webp" width="720" height="853" alt="" class="absolute inset-0 size-full object-cover" data-svc-img>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="flex flex-col gap-10 bg-black px-6 py-[var(--space-section)]">
+      <div class="flex min-h-[82px] items-end justify-between gap-6 pb-3">
+        <h2 class="home-h2" data-split>Featured <span class="hl">works</span><span class="text-lime">+</span></h2>
+        <a href="work.html" class="link-draw hit inline-flex shrink-0 items-center gap-2 t-small text-lime">See more work <img src="assets/figma/arrow.svg" width="16" height="11" alt=""></a>
+      </div>
+
+      <div class="grid gap-x-6 gap-y-10 md:grid-cols-2">
+        <a href="works/iffina-plus-2025.html" class="home-work group">
+          <span class="home-work-img"><img src="assets/figma/work-mind.webp" width="1400" height="736" alt="TEST 2" loading="lazy"></span>
+          <span class="home-work-meta">
+            <span class="home-work-title">TEST 2</span>
+            <span class="home-work-desc">Mahala · Brand strategy &amp; positioning, brand identity, event concept</span>
+          </span>
+        </a>
+        <a href="works/butter-baby.html" class="home-work group">
+          <span class="home-work-img"><img src="assets/figma/work-kimball.webp" width="1400" height="2052" alt="Butter Baby" loading="lazy"></span>
+          <span class="home-work-meta">
+            <span class="home-work-title">Butter Baby</span>
+            <span class="home-work-desc">Butter Baby Indonesia · Brand experience, event production, event operations</span>
+          </span>
+        </a>
+        <a href="works/labinak.html" class="home-work group">
+          <span class="home-work-img"><img src="assets/figma/banner.webp" width="1600" height="559" alt="Labinak" loading="lazy"></span>
+          <span class="home-work-meta">
+            <span class="home-work-title">Labinak</span>
+            <span class="home-work-desc">Anami Films · Brand experience, creative design solution, out-of-home</span>
+          </span>
+        </a>
+        <a href="works/project-4.html" class="home-work group">
+          <span class="home-work-img"><img src="assets/figma/work-henri.webp" width="1400" height="2100" alt="Project 4" loading="lazy"></span>
+          <span class="home-work-meta">
+            <span class="home-work-title">Project 4</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section id="clients" class="flex flex-col gap-10 bg-black px-6 py-[var(--space-section)]">
+      <div class="flex min-h-[82px] items-end pb-3">
+        <h2 class="home-h2" data-split>Seen &amp; <span class="hl">Trusted</span></h2>
+      </div>
+      <div class="home-clients" data-clients>
+        <ul class="home-clients-track" data-clients-track>
+          <li><a href="#" aria-label="Northwind"><img src="assets/clients/northwind.svg" alt="" loading="lazy"></a></li><li><a href="#" aria-label="Lumen"><img src="assets/clients/lumen.svg" alt="" loading="lazy"></a></li><li><a href="#" aria-label="Orbit"><img src="assets/clients/orbit.svg" alt="" loading="lazy"></a></li><li><a href="#" aria-label="Kora"><img src="assets/clients/kora.svg" alt="" loading="lazy"></a></li><li><a href="#" aria-label="Fable"><img src="assets/clients/fable.svg" alt="" loading="lazy"></a></li><li><a href="#" aria-label="Atlas"><img src="assets/clients/atlas.svg" alt="" loading="lazy"></a></li><li><a href="#" aria-label="Verdant"><img src="assets/clients/verdant.svg" alt="" loading="lazy"></a></li><li><a href="#" aria-label="Pulse"><img src="assets/clients/pulse.svg" alt="" loading="lazy"></a></li><li><a href="#" aria-label="Halo"><img src="assets/clients/halo.svg" alt="" loading="lazy"></a></li><li><a href="#" aria-label="Mono"><img src="assets/clients/mono.svg" alt="" loading="lazy"></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="bg-lime text-[#0b0b0a]" data-nav-light>
+    <div class="grid gap-y-12 px-6 pt-[clamp(72px,round(down,7.778vw,4px),112px)] md:grid-cols-[1fr_42.38%] md:grid-rows-[minmax(calc(196.94*var(--px)),auto)] md:gap-x-6">
+      <h2 class="home-footer-h" data-split>Let’s make your brand <span class="hl">rise&nbsp;up</span>, go <span class="hl">above</span> &amp; <span class="hl">beyond</span>.</h2>
+      <div class="home-contact">
+        <div>
+          <p class="home-contact-label">Social</p>
+          <ul class="home-contact-links">
+            <li><a href="https://www.instagram.com/upandabove_id/" target="_blank" rel="noopener">Instagram <svg class="home-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M5 19L18.5 5.5M7.5 5H19v11.5"/></svg></a></li>
+            <li><a href="https://www.linkedin.com/company/upandabove-agency/" target="_blank" rel="noopener">LinkedIn <svg class="home-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M5 19L18.5 5.5M7.5 5H19v11.5"/></svg></a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="home-contact-label">Contact</p>
+          <ul class="home-contact-links">
+            <li><a href="mailto:marketing.communications@upandabove.id">Email us <svg class="home-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" aria-hidden="true"><path d="M5 19L18.5 5.5M7.5 5H19v11.5"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid px-6 pt-[clamp(64px,round(down,10vw,4px),144px)] md:grid-cols-[1fr_42.38%] md:gap-x-6">
+      <p class="flex flex-wrap gap-6 t-micro md:col-start-2">
+        <span>© Up+Above 2026.</span>
+        <span>Designed by Parvis</span>
+        <a href="privacy.html" class="link-draw hit">Privacy policy</a>
+        <a href="terms.html" class="link-draw hit">Terms and conditions</a>
+      </p>
+    </div>
+
+    <div class="home-mask overflow-hidden px-[1.239%] pb-[0.607%] pt-[4.957%]">
+      <img src="assets/figma/logo-footer.svg" width="1404" height="248" alt="" class="block h-auto w-full" data-home-mark>
+    </div>
+  </footer>
+
+  <script src="dist/home.js"></script>
+</body>
+</html>
